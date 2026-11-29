@@ -45,7 +45,7 @@ Dr. Bijaya Bikram Samal
 Institute Postdoctoral Fellow at IIT Kanpur, working on 4D printing, smart materials and metamaterials since 2016.
 4D printing in India Publications
 Latest
-Teaching Tutor for TA111 at IIT Kanpur Fellowship JST Sakura Science Fellowship for a research visit to Kyushu Institute of Technology, Japan Paper Paper in Thin-Walled Structures (Q1, IF 6.6) Paper Paper in Sensors and Actuators A (Q1, IF 5.1) Project Cargo Hyperloop (CABCH) proof of concept demonstrated at IIT Kanpur; project film released Patent Two Indian patents filed: Cargo Hyperloop & Bouligand-auxetic metamaterial Paper Paper in Nanotechnology Reviews (Q1, IF 6.1) Workshop RAMEA 2026 : 3D/4D printing workshop at NERIST, Arunachal Pradesh Accepted Chapter accepted in Elsevier's Handbook of 4D Printing of Shape Memory Polymers Event Symposium organizer, MSE 2026 , TU Darmstadt, Germany Paper Paper in National Academy Science Letters : sustainable 3D printing of PHA Appointment Now Institute Postdoctoral Fellow , IIT Kanpur Book Lead editor: 4D Printing Technology (Wiley, 2025)
+Project Rolls-Royce & IIT Kanpur launch the EVRN project on engine-vibration cabin noise Teaching Tutor for TA111 at IIT Kanpur Fellowship JST Sakura Science Fellowship for a research visit to Kyushu Institute of Technology, Japan Paper Paper in Thin-Walled Structures (Q1, IF 6.6) Paper Paper in Sensors and Actuators A (Q1, IF 5.1) Project Cargo Hyperloop (CABCH) proof of concept demonstrated at IIT Kanpur; project film released Patent Two Indian patents filed: Cargo Hyperloop & Bouligand-auxetic metamaterial Paper Paper in Nanotechnology Reviews (Q1, IF 6.1) Workshop RAMEA 2026 : 3D/4D printing workshop at NERIST, Arunachal Pradesh Accepted Chapter accepted in Elsevier's Handbook of 4D Printing of Shape Memory Polymers Event Symposium organizer, MSE 2026 , TU Darmstadt, Germany Paper Paper in National Academy Science Letters : sustainable 3D printing of PHA Appointment Now Institute Postdoctoral Fellow , IIT Kanpur Book Lead editor: 4D Printing Technology (Wiley, 2025)
 All news
 Dr. Bijaya Bikram Samal
 4D Printing Institute Postdoctoral Fellow IIT Kanpur Wiley Book Editor
@@ -200,6 +200,11 @@ Chief Minister Award & Startup Grant Startup India Odisha Yatra; incubation gran
 View all honors
 JST Sakura Science visit · Kyushu Institute of Technology, Japan (2026)
 Latest News
+Project
+25 Nov 2026 2 min read
+Rolls-Royce and IIT Kanpur launch the EVRN research project
+A six-month joint project on Engine Vibration Related Noise (EVRN): how engine vibrations travel through the aircraft structure and become cabin noise. The project is being carried out at Dr. Samal's lab, the SMSS Lab, IIT Kanpur, led by Prof. Bishakh Bhattacharya, whose experimental rig will test a numerical method developed by Rolls-Royce.
+Read more about Rolls-Royce and IIT Kanpur launch the EVRN research project
 Teaching
 Nov 2026 1 min read
 Tutor for TA111 at IIT Kanpur
@@ -235,11 +240,6 @@ Paper
 MWCNT-coated nickel foam for EMI shielding (Nanotechnology Reviews, Q1)
 Lightweight nickel foam coated with multi-walled carbon nanotubes for electromagnetic interference shielding, with multiphysics evaluation.
 Read more about MWCNT-coated nickel foam for EMI shielding (Nanotechnology Reviews, Q1)
-Workshop
-4–5 Apr 2026 1 min read
-3D/4D printing workshop at RAMEA 2026, NERIST
-Speaker at the two-day RAMEA 2026 pre-conference workshop "3D/4D Printing: From Fundamentals to Functional Structures & Innovation Pathways" at NERIST, Arunachal Pradesh, with speakers from IIT Kanpur, IIT Bombay and IIT Guwahati.
-Read more about 3D/4D printing workshop at RAMEA 2026, NERIST
 View all news
 Books & Chapters
 Lead Editor · 2025
@@ -501,6 +501,15 @@ Sustainability
 Biodegradable polymers for AM
 Printability, dimensional accuracy and anaerobic biodegradability of PHA and PHB filaments and printed parts.
 Papers
+Current Projects
+Team lead
+Compressed-Air Based Cargo Hyperloop (CABCH)
+A proof of concept for moving cargo through a closed-loop pipeline using compressed-air propulsion, a three-rail guidance system and automated loading and unloading. A two-year project at the SMSS Lab, IIT Kanpur, sponsored by CMPDI under the Ministry of Coal, with Prof. Bishakh Bhattacharya as PI and Dr. Rajesh Ranjan as Co-PI. Dr. Samal led the team.
+Project page and film
+Industry · Rolls-Royce
+Engine Vibration Related Noise (EVRN)
+A six-month joint research project of Rolls-Royce and IIT Kanpur, launched on 25 November 2026. It studies structure-borne noise: engine vibrations that travel through the aircraft structure and reach the cabin as sound. A scale fuselage model driven by a mechanical vibration source, fitted with acoustic and vibration sensors, will validate a numerical method developed by Rolls-Royce. The project is being carried out at the SMSS Lab, IIT Kanpur, led by Prof. Bishakh Bhattacharya .
+News
 Key Findings
 What the published work shows, in brief. Each links to the paper.
 Programming decides how a 4D-printed part behaves
