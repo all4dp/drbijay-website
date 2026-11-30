@@ -615,3 +615,42 @@ main{display:block}
 /* a11y: links inside running text are underlined, not colour-only */
 .post p a,.lead a,.body p a,main p a:not(.btn):not(.rm){text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
 .fbtn .n{opacity:1}
+/* Guide, paper and article pages (Nov 2026) */
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;padding:0;margin:0;border-radius:12px;overflow:hidden;cursor:pointer;background:var(--navy)}
+.yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:rgba(179,32,58,.94);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.yt .pl::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:15px 0 15px 24px;border-color:transparent transparent transparent #fff}
+.yt:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ytf{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;display:block}
+.vcap{font-size:14px;color:var(--muted);margin:8px 0 0}
+.steps{list-style:none;padding:0;margin:22px 0 10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;counter-reset:st}
+.steps li{border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;background:var(--bg-2);counter-increment:st;position:relative;font-size:16px;line-height:1.5}
+.steps li::before{content:counter(st);position:absolute;top:12px;right:14px;font:700 13px/1 var(--fh);color:var(--muted)}
+.steps svg{display:block;width:100%;height:auto;max-height:96px;margin:0 0 10px}
+.steps b{display:block;color:var(--ink);font-family:var(--fh);margin-bottom:4px}
+.figcap{font-size:14px;color:var(--muted);margin:4px 0 22px}
+.qa4{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:18px 0 26px}
+.qa4 section{border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;background:#fff}
+.qa4 h2{font-size:19px!important;margin:0 0 8px!important}
+.qa4 p{margin:0;font-size:16.5px;line-height:1.6}
+.cite{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;font-size:15.5px;line-height:1.6;overflow-wrap:anywhere}
+.cite .btns{margin-top:12px}
+.measured{display:inline-block;font:600 11.5px/1 var(--fh);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--tint);color:var(--navy);margin-right:6px;vertical-align:2px}
+.measured.prop{background:var(--gold-soft);color:#6b5414}
+.eq{font-family:Georgia,serif;font-size:18px;background:var(--bg-2);border-radius:8px;padding:12px 16px;margin:10px 0;overflow-x:auto;white-space:nowrap}
+.pitem h3 a{color:inherit;text-decoration:none}.pitem h3 a:hover{color:var(--accent);text-decoration:underline}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.start a{display:block;border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;background:#fff;color:var(--ink);text-decoration:none;box-shadow:var(--shadow-sm)}
+.start a b{display:block;font-family:var(--fh);font-size:18px;margin-bottom:6px;color:var(--navy)}
+.start a span{color:var(--text);font-size:15.5px;line-height:1.5}
+.start a:hover b{color:var(--accent)}
+@media (max-width:600px){.prose{font-size:17px}.eq{font-size:16px}.steps{grid-template-columns:1fr 1fr}}
+.phead{padding:26px 0 8px}
+.phead .eyebrow{font:600 13px/1.3 var(--fh);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.phead h1{font-size:clamp(26px,3.4vw,42px);line-height:1.15;margin:0 0 12px;color:var(--navy);text-wrap:balance;max-width:28ch}
+.phead .lede{font-size:clamp(17px,1.5vw,20px);color:var(--text);max-width:70ch;margin:0;line-height:1.55}
+.steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+.qa4{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:1100px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){.qa4{grid-template-columns:1fr}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.steps svg{max-width:220px}}
