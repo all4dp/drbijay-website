@@ -18,11 +18,23 @@ Key facts:
 ## Main pages
 - [Home](https://www.drbijay.com/): profile, quick facts, research, statistics
 - [4D Printing in India: who started it](https://www.drbijay.com/4d-printing-india.html): history of 4D printing research in India since 2016, with sources
-- [What is 4D printing?](https://www.drbijay.com/what-is-4d-printing.html): plain-language guide to 4D printing, materials, programming and applications
+- [What is 4D printing?](https://www.drbijay.com/what-is-4d-printing.html): definition, a step-by-step shape memory polymer example from published experiments, materials, stimuli and limits
+- [How shape recovery is measured in 4D-printed polymers](https://www.drbijay.com/shape-recovery-4d-printing.html): fold-deploy test, Rf, Rr and SMI equations, worked example from real data
 - [About](https://www.drbijay.com/about.html): biography, journey, education, mentors
 - [Publications](https://www.drbijay.com/publications.html): journal articles with DOIs
 - [Books and chapters](https://www.drbijay.com/books.html)
 - [Conferences](https://www.drbijay.com/conferences.html)
+
+## Paper summaries (plain language, with DOI)
+- [Programming during vs after printing (Smart Mater. Struct. 2023)](https://www.drbijay.com/paper-4d-printing-programming-pdp-pap.html)
+- [Infill density and bed temperature in FDM 4D printing (J. Mech. Sci. Technol. 2024)](https://www.drbijay.com/paper-4d-printing-infill-bed-temperature.html)
+- [Nitinol SMA wire actuators with bead-on-fiber coating (Sens. Actuators A 2026)](https://www.drbijay.com/paper-nitinol-sma-actuator-bead-on-fiber.html)
+- [3D printing PHA/PHB by FDM for dimensional accuracy (Natl. Acad. Sci. Lett. 2026)](https://www.drbijay.com/paper-pha-3d-printing-dimensional-accuracy.html)
+- [Laser polishing of LPBF cobalt-chrome (Int. J. Adv. Manuf. Technol. 2024)](https://www.drbijay.com/paper-laser-polishing-lpbf-cobalt-chrome.html)
+
+## Projects
+- [Cargo Hyperloop (CABCH)](https://www.drbijay.com/cargo-hyperloop.html): 1:20-scale compressed-air cargo testbed, SMSS Lab, IIT Kanpur
+- [EVRN](https://www.drbijay.com/evrn-project.html): Rolls-Royce and IIT Kanpur project on engine vibration related cabin noise
 - [Research metrics](https://www.drbijay.com/metrics.html): citations and h-index
 
 ## Optional
@@ -76,6 +88,14 @@ Research areas
 4D printing, shape memory polymers, additive manufacturing, bioinspired metamaterials, Cargo Hyperloop.
 New to 4D printing?
 Read What is 4D printing? , a plain-language guide.
+Start Here
+Explanations and research summaries written for readers outside the lab.
+What is 4D printing? A definition and a step-by-step example from published experiments.
+Measuring shape recovery The fold-deploy test, equations and a worked example.
+Programming during vs after printing Why printing itself can program a shape memory polymer.
+Nitinol wire actuators How a shape memory alloy wire moves, and a coating that speeds it up.
+Cargo Hyperloop (CABCH) A 1:20-scale compressed-air cargo testbed at IIT Kanpur.
+EVRN project Rolls-Royce and IIT Kanpur study of aircraft cabin noise.
 Research Journey
 The work has grown one step at a time: a low-cost FDM printer built as a B.Tech project in 2015, shape-changing parts in 2016, a Ph.D. on 4D printing at IIT Kharagpur, a Wiley book with his mentors, and now metamaterials and transport systems at IIT Kanpur, always with the guidance of mentors and the help of many collaborators and students.
 Since 2016
@@ -341,61 +361,403 @@ Applications include self-folding and deployable structures, soft robotic actuat
 
 ==== https://www.drbijay.com/what-is-4d-printing.html ====
 What is 4D Printing?
-A plain-language guide by Dr. Bijaya Bikram Samal, who has worked on 4D printing since 2016.
-3D + time A printed part that changes shape later
-SMPs Shape memory polymers are the most common material
-Stimulus Heat, water, light, magnetic or electric field
-2016 4D printing research begins in India
-4D printing is the 3D printing of stimulus-responsive ("smart") materials so that the printed object changes its shape, properties or function over time when it is exposed to a stimulus such as heat, water, light, a magnetic field or an electric field. The fourth dimension is time.
-4D printing in one minute
-In ordinary 3D printing, a part keeps the shape it was printed in. In 4D printing, the part is designed to move after printing: a flat sheet folds itself into a box, a lattice shrinks to absorb an impact, a gripper closes when it is warmed. The motion is not driven by motors. It is stored in the material and in the way the part was printed and programmed.
-How does 4D printing work?
-Every 4D-printed part needs three things:
-A smart material that responds to a stimulus, for example a shape memory polymer (SMP), a shape memory alloy such as nickel–titanium (NiTi), a hydrogel or a liquid crystal elastomer.
-A design that turns the material's response into a useful motion, such as a hinge, a bilayer, an auxetic lattice or a gradient of layers.
-A stimulus that triggers the change: hot water or air, moisture, UV or visible light, a magnetic field or an electric current.
-For shape memory polymers, the part is usually programmed after printing. It is heated above its transition temperature, deformed into a temporary shape, and cooled so that the shape is fixed. When it is heated again, it returns to the printed shape. How well it does this is measured by the shape fixity ratio and the shape recovery ratio .
-Programming strategies
-The same printed part can behave very differently depending on how it is programmed. Dr. Samal's work compares programming above and below the glass transition temperature (hot and cold programming) and shows how the choice changes recovery, stiffness and the material's internal structure ( Smart Materials and Structures, 2023 ). His later work shows that infill density, bed temperature and build orientation in fused deposition modelling (FDM) also change the shape memory behaviour ( J. Mech. Sci. Technol., 2024 ).
-Which 3D printing processes are used?
-Fused deposition modelling (FDM / FFF): low-cost printing of thermoplastic SMPs such as PLA and TPU. Printing itself can pre-strain the material.
-Direct ink writing (DIW): extrusion of hydrogels, elastomers and composite inks, often with several materials.
-Vat photopolymerisation (SLA, DLP) and PolyJet: fine features and multi-material parts.
-Two-photon polymerisation: micro- and nanoscale 4D printing.
-Laser powder bed fusion (LPBF) and directed energy deposition: shape memory alloys such as NiTi.
-Applications of 4D printing
+A definition, a step-by-step example from published experiments, and what still limits it. By Dr. Bijaya Bikram Samal, who has worked on 4D printing since 2016.
+Definition
+4D printing is 3D printing of a part that is designed to change its shape, properties or function after it has been printed, when a stimulus such as heat, water, light or a magnetic field acts on it. The fourth dimension is time: the printer builds the part, and a response stored in the material during printing or a later programming step makes it move on its own.
+The term was introduced by Skylar Tibbits at MIT in 2013 ( TED talk ). Since then the field has grown from self-folding demonstrations into a research area of its own. The rest of this page follows one real printed part from the printer to its recovery, then answers the questions people most often ask.
+A worked example: a 4D-printed PLA hinge, step by step
+The clearest way to see 4D printing is to follow one specimen. The steps below come from my experiments at IIT Kharagpur, published in Smart Materials and Structures (2023) . The material is a PLA-based shape memory polymer (SMP) with a glass transition temperature (T g ) of 60–62 °C. The printer is an ordinary Creality Ender 3 desktop FDM printer.
+Print flat The strip is printed flat (180°). As the nozzle moves, it stretches each hot bead, and the cooled layers keep that stretch as stored strain.
+Warm and bend It is warmed to about 50 °C, just below T g , bent to 90° in a fixture and held for 10 minutes.
+Shape fixed Out of the fixture, the strip keeps the bent shape. This temporary shape is what gets measured as the fixed angle.
+Reheat and recover In a hot-water bath at about 70 °C, above T g , the stored strain is released and the strip unfolds back towards flat.
+Steps follow the "programming during printing" route in Samal et al., Smart Mater. Struct. 32 (2023) 074003. Drawings are simplified.
+Measured For three 4 mm thick strips programmed this way, the shape returned on average 99.25% of the way to flat. Shape fixity and the overall shape memory index were also above 98%. How these ratios are calculated from the angles is explained, with the same numbers, in How shape recovery is measured in 4D-printed polymers .
+What the printer contributes, and what programming contributes
+In this route, called programming during printing , the printer does the programming: the strain that later drives the motion is stored while the beads are laid down. The 10-minute bend only sets a temporary shape. In the other route, programming after printing , the printed part is clamped in its new shape and heated to around 90 °C. The new "memory" is then created by heat and clamping, after the printing is over.
+The two routes behave very differently on the same printer and material. In the 4 mm strips, parts programmed after printing recovered on average 55.72% , against 99.25% for programming during printing. In 2 mm strips the averages were 61.54% and 93.85%. Parts programmed after printing were harder and stiffer in nanoindentation tests, so the choice is a trade-off between recovery and stiffness ( DOI ).
+Ordinary print settings matter as well. In a later study with origami-style notched specimens and a different PLA filament, recovery after programming during printing rose from 60.55% at 40% infill to 72.47% at 100% infill. With an unheated bed (24 °C) it reached 76.57%, falling to 65.55% when the bed was heated to 100 °C ( study summary ). The specimen design differed from the hinge above, so the two studies' numbers should not be compared directly.
+Do you need a special "4D printer"?
+No. Most 4D printing research, including all the polymer experiments on this page, uses standard 3D printers. A low-cost desktop FDM printer can start the work; the low-cost method paper notes FDM printers costing as little as US$100. What makes a print "4D" is three things: a stimulus-responsive material, a design that turns its response into useful motion (a hinge, a bilayer, a lattice), and a programming step that sets up the change. Specialised machines are used for some materials. Multi-material and direct ink writing (DIW) printers handle hydrogels and composite inks. Laser powder bed fusion prints shape memory alloys such as NiTi.
+4D printing vs 3D printing
+Feature 3D printing 4D printing
+Shape after printing Stays as printed Changes later, on a trigger
+Materials Any printable material Stimulus-responsive materials, or combinations designed to respond
+Extra step Post-processing (support removal, finishing) Programming: setting the temporary and remembered shapes
+What is tested Dimensions, strength, surface Also shape fixity, shape recovery, response time and cycle life
+Typical use Prototypes, tooling, end-use parts Actuators, deployable and adaptive structures (mostly at research stage)
+Which materials respond to which stimuli?
+Material Stimulus What it does
+Shape memory polymers (e.g. PLA- and polyurethane-based) Heat above the transition temperature Returns from a temporary shape to a remembered shape, usually once per programming
+Shape memory alloys (NiTi, "Nitinol") Heat, often from an electric current A wire contracts by a few percent and lifts a load; it relaxes when cooled. See the Nitinol actuator study
+Hydrogels Water, humidity, pH or temperature Swell or shrink, which bends layered designs
+Liquid crystal elastomers Heat or light Contract along the printed direction and expand when the stimulus is removed
+Magnetic-particle composites Magnetic field Bend or fold quickly, without contact
+How is the change measured?
+For bending and folding parts, the usual test is a fold-deploy test. Three angles are recorded: the printed or programmed angle, the fixed angle after deformation, and the final angle after recovery. From these come the shape fixity ratio (how well the temporary shape is held), the shape recovery ratio (how far it returns) and their product, the shape memory index . A hot-water bath with a thermostat and a video of the actuation is enough to do this accurately. Read the step-by-step method with a worked calculation .
+What limits practical use?
+Speed. Most 4D-printed parts move by heating and cooling, so they are slow. In Nitinol wire actuators, cooling time rose from 3.36 s to 11.03 s as wire diameter went from 100 µm to 300 µm, which cut the actuation frequency from 230 to 75 mHz ( study summary ).
+Cycle life. A PLA bending actuator programmed during printing worked for 140 cycles before it failed, with a recovery of around 60% ( study summary ). That suits low-cycle uses, not continuous machinery.
+One-way memory. Most printed SMPs remember one shape. After recovery they have to be programmed again before the next use.
+Sensitivity to settings. Bed temperature alone moved recovery by about 11 percentage points in the infill and bed temperature study. Repeatable parts need tightly controlled printing.
+Printability of new materials. Sustainable polymers such as PHB warp and stick poorly to the bed. In our PHA study they needed an unheated bed, a brim and tuned settings to print accurately.
+Recovery versus stiffness. Programming after printing gave stiffer, harder parts but lower recovery than programming during printing, so designers must choose.
+Where 4D printing is being applied
+Proposed and in development Most applications below are at laboratory or prototype stage:
 Self-folding and deployable structures for space, packaging and architecture
 Soft robotic grippers and actuators that need no motors
 Biomedical devices such as stents, scaffolds and implants that change shape in the body
 Mechanical metamaterials that absorb impact or isolate vibration, including auxetic and bioinspired Bouligand designs
 Photonics, sensors and smart textiles
-Security devices: Dr. Samal's lab has built a 4D-printed mechanical steganography device that hides and reveals information
-4D printing vs 3D printing
-Feature 3D printing 4D printing
-Shape after printing Fixed Changes over time
-Materials Any printable material Stimulus-responsive (smart) materials
-Extra step Post-processing Programming and a trigger
-Typical use Prototypes, tooling, end-use parts Actuators, deployable and adaptive structures
-A short history
-The term "4D printing" was introduced by Skylar Tibbits at MIT in 2013. Research then grew quickly worldwide. In India , 4D printing research began in 2016 , when Bijaya Bikram Samal started work on controlled shape-changing components at VSSUT Burla. His 2017 paper at COPEN 10, IIT Madras, is recorded as the first research on 4D printing in India. Read the full history of 4D printing in India .
+Security devices: a laboratory prototype of a 4D-printed mechanical steganography device that hides and reveals information through programmed shape change ( technologies )
+A short history, and 4D printing in India
+After Tibbits introduced the term in 2013, research grew quickly worldwide. In India, 4D printing research began in 2016, when I started work on controlled shape-changing components as an M.Tech student at VSSUT Burla. That work was presented at COPEN 10, IIT Madras, in 2017, and is recorded as the first research on 4D printing in India. Read the history of 4D printing in India .
 Further reading
-For a full treatment, see 4D Printing Technology: Principles, Materials and Applications (Wiley-Scrivener, 2025), edited by B. B. Samal, C. S. Kumar and S. K. Varshney, and the list of 4D printing publications .
+Programming during vs after printing: summary of the 2023 study
+How infill density and bed temperature change shape memory: summary of the 2024 study
+How shape recovery is measured in 4D-printed polymers
+4D Printing Technology: Principles, Materials and Applications (Wiley-Scrivener, 2025), edited by B. B. Samal, C. S. Kumar and S. K. Varshney
+All publications
+Video: the hinge experiment in under 3 minutes.
 Key terms
-Shape memory polymer (SMP) A polymer that remembers its printed shape and returns to it when heated
-Glass transition temperature (T g ) The temperature above which an SMP becomes soft and can be reshaped
-Shape fixity / recovery ratio How well a temporary shape is held, and how fully the original shape returns
-Metamaterial A structure whose properties come from its geometry, such as a lattice that shrinks sideways when compressed
+Shape memory polymer (SMP) A polymer that can hold a temporary shape and return to a remembered one when heated
+Glass transition temperature (T g ) The temperature range in which an SMP turns from rigid to soft
+Shape fixity / recovery ratio How well a temporary shape is held, and how fully the remembered shape returns
+Programming The heat-and-deform step that sets which shape the part remembers
 4D Printing FAQ
 What is 4D printing in simple words?
-4D printing is 3D printing with smart materials, so the printed object can change its shape or properties later on its own when it is heated, wetted, lit or exposed to a magnetic or electric field. Time is the fourth dimension.
+4D printing is 3D printing of a part that is designed to change its shape or properties later, on its own, when it is heated, wetted, lit or placed in a magnetic field. Time is the fourth dimension.
+Is there a special 4D printer?
+No. Most 4D printing uses ordinary 3D printers, often low-cost FDM printers. What makes a print "4D" is the stimulus-responsive material, the design and the programming step, not the machine.
+What is the difference between 3D printing and 4D printing?
+A 3D-printed part keeps the shape it was printed in. A 4D-printed part is made from a stimulus-responsive material and programmed so that it changes its shape, stiffness or function after printing.
 What materials are used in 4D printing?
-The most common are shape memory polymers (for example PLA- and polyurethane-based materials), shape memory alloys such as NiTi, hydrogels, liquid crystal elastomers, and composites with magnetic or conductive fillers.
+The most common are shape memory polymers such as PLA- and polyurethane-based materials, shape memory alloys such as NiTi, hydrogels, liquid crystal elastomers, and composites with magnetic or conductive fillers.
+How is shape recovery measured?
+For bending parts, by a fold-deploy test: the fixed angle and the recovered angle are measured and turned into the shape fixity ratio, the shape recovery ratio and the shape memory index.
 Who started 4D printing research in India?
 Dr. Bijaya Bikram Samal started 4D printing research in India in 2016. His paper "Controlled Shape Changing Components by Using 4D Printing Technology", presented at COPEN 10, IIT Madras, in 2017, is recorded as the first research in India on 4D printing.
-What is the difference between 3D printing and 4D printing?
-A 3D-printed part keeps the shape it was printed in. A 4D-printed part is made from a stimulus-responsive material and is designed to change its shape, stiffness or function over time.
 Is there a textbook on 4D printing?
 Yes. 4D Printing Technology: Principles, Materials and Applications (Wiley-Scrivener, 2025), edited by Bijaya Bikram Samal, Cheruvu Siva Kumar and Shailendra Kumar Varshney, covers principles, materials, characterization and applications.
+
+
+==== https://www.drbijay.com/shape-recovery-4d-printing.html ====
+Article · Methods in 4D printing
+How shape recovery is measured in 4D-printed polymers
+The fold-deploy test turns three angles into the numbers that describe a shape memory part. Here is the setup, the equations and a worked example from real measurements.
+A 4D-printed shape memory polymer part is judged by two questions. How well does it hold the temporary shape it is given? And how fully does it return when triggered? For hinges and bending strips, both can be answered with a protractor-level measurement: the fold-deploy test . The low-cost version below was developed with my Ph.D. co-authors at IIT Kharagpur and used in the studies linked on this page ( Materials Today: Proceedings ).
+The three numbers
+Shape fixity ratio, R f : how much of the intended shape is actually held after programming.
+Shape recovery ratio, R r : how much of the deformation is undone when the part is reheated.
+Shape memory index, SMI : R f × R r , one figure for overall performance.
+The setup
+Everything can be built in a teaching lab:
+A fixture that holds the printed strip at the target angle, usually 90°.
+A hot-water bath : a glass chamber of deionised water heated by an immersion rod, with a stirrer so the temperature is even. A waterproof NTC thermistor (10 kΩ) reads the water temperature, and a 12 V relay thermostat switches the heater to hold the set point.
+A camera. The recovery is filmed, and angles are measured from the frames with free video-analysis software such as Tracker, which also gives recovery time and speed.
+Step by step, for a part programmed during printing
+Print the strip flat. The printed shape is the remembered shape, so the maximum programmed angle θ max is 180°.
+Measure the fixed angle θ fix . A printed part is never perfect, so this may be 178–179° instead of 180°.
+Deform : warm the strip below its glass transition temperature (about 50 °C for the PLA used here), bend it to 90° in the fixture and hold for 10 minutes. Measure the actual deformed angle θ def , which may differ slightly from 90°.
+Recover : put the strip in the bath above its glass transition temperature (about 70 °C here) and film it. Measure the final angle θ end : how far the strip is still from flat when it stops moving.
+The equations
+R f = θ fix / θ max
+R r = [θ fix − (θ end + (90 − θ def ))] / θ fix
+SMI = R r × R f
+The term (90 − θ def ) corrects for a bend that did not reach exactly 90°. Without it, a strip that was under-bent would look as if it had recovered better than it did.
+A worked example from real data
+These are the measured angles of one 4 mm PLA strip programmed during printing, from Table 3 of my 2023 study in Smart Materials and Structures :
+θ max θ fix θ def θ end
+180° 179° 90° 1°
+R f = 179 / 180 = 99.44%
+R r = [179 − (1 + (90 − 90))] / 179 = 178 / 179 = 99.44%
+SMI = 0.9944 × 0.9944 = 98.88%
+A second strip from the same set shows why the correction matters. It was bent only to θ def = 88° and returned fully (θ end = 0°). Its recovery is [179 − (0 + 2)] / 179 = 98.88%, not 100%, because the missing 2° of bending was never recovered.
+For a part programmed after printing
+When the part is clamped and heated after printing, the remembered shape is the clamped 90° shape, so θ max = 90°. It is then opened out towards flat as the temporary shape, and the correction uses 180° instead of 90°:
+R r = [θ fix − (θ end + (180 − θ def ))] / θ fix
+Example from the same study, a 4 mm strip: θ fix = 75°, θ def = 160°, θ end = 10°. Then R f = 75 / 90 = 83.33%, R r = [75 − (10 + 20)] / 75 = 60.00%, and SMI = 50.00%.
+Practical tips
+Test several samples. Report the number of samples and the average. The 2023 study used three per condition and a t-test to compare methods.
+Keep the bath even. The stirrer spreads heat through the whole chamber, so the entire strip sees the set temperature.
+Report thickness and print settings. In the 2023 study, 2 mm and 4 mm strips behaved differently. In the 2024 study , bed temperature alone changed recovery by about 11 percentage points.
+Measure from video, not by eye. One recording gives the angles, the actuation time and the speed, and the frames can be re-measured later.
+For background on why these parts change shape at all, see What is 4D printing?
+Video: the low-cost hot-water rig and angle method (2 min 20 s).
+Sources
+The method Materials Today: Proceedings, Vol. 101 (2024), pp. 7–14
+The data Smart Materials and Structures 32 (2023) 074003
+Print settings J. Mech. Sci. Technol. 38 (2024)
+Questions about shape recovery
+What is the shape recovery ratio?
+The shape recovery ratio is the fraction of a temporary deformation that a shape memory part undoes when it is reheated. 100% means it returns exactly to its remembered shape.
+What is the shape fixity ratio?
+The shape fixity ratio is the fraction of the intended shape that the part actually holds after programming, for example a fixed angle of 179° for an intended 180°.
+What is the shape memory index?
+The shape memory index is the product of the shape fixity ratio and the shape recovery ratio. It gives one figure for overall shape memory performance.
+
+
+==== https://www.drbijay.com/paper-4d-printing-programming-pdp-pap.html ====
+Paper summary · Smart Materials and Structures, 2023
+4D printing: programming a shape memory polymer during printing vs after printing
+Can the 3D printer itself program a shape memory polymer, and how does that compare with the usual heat-and-clamp programming done afterwards?
+What problem did we study?
+A 4D-printed shape memory polymer only changes shape if it has been "programmed". We compared two ways of doing this on an FDM printer: storing the strain while printing (programming during printing, PDP) and clamping and heating the part afterwards (programming after printing, PAP).
+How did we test it?
+PLA shape memory polymer strips (T g 60–62 °C), 2 mm and 4 mm thick, were printed on a Creality Ender 3 and programmed by each route. A fold-deploy test in a hot-water bath measured shape fixity and recovery. XRD, ATR-FTIR, FE-SEM and nanoindentation showed what changed inside the material.
+What did we find?
+Measured PDP strips recovered far better: on average 99.25% vs 55.72% for PAP in 4 mm strips, and 93.85% vs 61.54% in 2 mm strips. PAP parts were harder and stiffer and more crystalline (42% vs 6.5% by XRD).
+Why does it matter?
+The printer is not just a shaping tool: with the right settings it programs the part as it builds it. Designers can choose PDP for maximum recovery or PAP for stiffer parts, using the same low-cost printer and filament.
+The experiment in more detail
+Programming during printing. The hot bead leaving the 0.4 mm nozzle is stretched as the nozzle moves, and the stretch is frozen in as the layers cool. The printed flat shape (180°) is the remembered shape. Each strip was warmed to about 50 °C, bent to 90° in a fixture for 10 minutes, and then recovered in water at about 70 °C.
+Programming after printing. The printed strip was bent to 90° at 50 °C, clamped, and held at about 90 °C for 10 minutes before cooling. The 90° shape became the remembered shape. The strip was then deformed again and recovered in hot water.
+Average of three strips Shape fixity R f Shape recovery R r Shape memory index
+PDP, 4 mm 99.25% 99.25% 98.50%
+PAP, 4 mm 87.77% 55.72% 49.24%
+PDP, 2 mm 99.44% 93.85% 93.32%
+PAP, 2 mm 85.17% 61.54% 52.95%
+From Table 3 of the paper. Statistical tests found significant differences between PDP and PAP in recovery ratio and shape memory index, but not in fixity ratio.
+Measured A PDP bending actuator was cycled until it failed: it worked for 140 cycles, with a recovery of around 60% by the end of its life.
+Proposed The paper suggests low-cost, low-cycle, heat-driven shape-changing parts for biomedical, photonics and robotics uses. A working prototype showed PDP and PAP parts actuating side by side in hot water. Field use was not tested.
+For how the fixity and recovery numbers are worked out from angles, see How shape recovery is measured in 4D-printed polymers . For the wider picture, see What is 4D printing?
+Cite this paper B. B. Samal, A. Jena, S. K. Varshney, C. S. Kumar. 4D Printing of Shape Memory Polymers: A Comparative Study of Programming Methodologies on Various Material Properties. Smart Materials and Structures , IOP Publishing, Vol. 32, No. 7, 074003, 2023. DOI: 10.1088/1361-665X/acda6e Read at the publisher (DOI) Full text PDF Video on YouTube
+Video summary (2 min 47 s).
+Related
+Infill density and bed temperature The follow-up study on print settings (2024)
+Measuring shape recovery The fold-deploy test, step by step
+What is 4D printing? Definition and worked example
+
+
+==== https://www.drbijay.com/paper-4d-printing-infill-bed-temperature.html ====
+Paper summary · Journal of Mechanical Science and Technology, 2024
+FDM 4D printing: how infill density and bed temperature change shape memory
+Two settings every FDM user changes without a second thought turn out to control how well a 4D-printed part returns to shape.
+What problem did we study?
+Earlier work on FDM 4D printing looked mostly at print speed and nozzle temperature. Infill density and print-bed temperature had received little attention, especially for parts programmed after printing.
+How did we test it?
+Origami-style notched PLA shape memory specimens (T g 60 °C) were printed on a Creality Ender 3 at 40, 70 and 100% infill and at bed temperatures of 24, 30, 60 and 100 °C. Each was programmed during printing (PDP) or after printing (PAP) and tested with a fold-deploy angle method.
+What did we find?
+Measured With PDP, recovery rose from 60.55% to 72.47% as infill went from 40% to 100%. It fell from 76.57% with an unheated (24 °C) bed to 65.55% at 100 °C. Shape fixity barely changed. PDP's shape memory index was about 40 percentage points higher than PAP's.
+Why does it matter?
+Shape memory can be tuned with ordinary slicer settings. Denser infill stores more pre-strain; a hot bed slows cooling and relaxes it. Anyone printing shape-changing parts should report and control both settings.
+Results in full
+Setting (PDP) Fixity R f Recovery R r SMI
+Infill 40% 100% 60.55% 60.55%
+Infill 70% 99.44% 65.92% 65.55%
+Infill 100% 98.88% 72.47% 71.66%
+Bed 24 °C 97.22% 76.57% 74.44%
+Bed 30 °C 97.77% 76.14% 74.44%
+Bed 60 °C 99.44% 71.50% 71.11%
+Bed 100 °C 100% 65.55% 65.55%
+From Table 4 of the paper. For PAP (Table 5), recovery stayed between 21.34% and 34.88% across the same settings.
+Why infill helps. More material and fewer gaps between beads mean more stretched polymer to store pre-strain, which drives the shape change.
+Why a hot bed hurts. A heated bed slows cooling, so less residual strain is locked in and some thermal stresses relax before the part is removed.
+Limits. The study used one PLA-based material, one printer and two settings, with relatively thin parts. Thicker parts and other materials and processes were left for future work.
+Proposed The paper points to morphing aerospace structures, patient-specific implants and soft robots as future uses. These were not tested.
+See how this fits with the earlier programming study , and the step-by-step example in What is 4D printing?
+Cite this paper B. B. Samal, S. K. Varshney, C. S. Kumar. Four-dimensional (4D) Printing through FDM: Effect of infill density and bed temperature on shape memory properties in different thermo-mechanical programming conditions. Journal of Mechanical Science and Technology , Springer, Vol. 38, Issue 8, pp. 4313–4319, 2024. DOI: 10.1007/s12206-024-0727-3 Read at the publisher (DOI) Full text PDF Video on YouTube
+Video summary (3 min 20 s).
+Related
+Programming during vs after printing The 2023 study
+Measuring shape recovery The fold-deploy test, step by step
+What is 4D printing? Definition and worked example
+
+
+==== https://www.drbijay.com/paper-nitinol-sma-actuator-bead-on-fiber.html ====
+Paper summary · Sensors and Actuators A: Physical, 2026
+Nitinol wire actuators: how they move, why they are slow, and how a beaded coating helps
+A shape memory alloy wire is a light, silent linear actuator. Its weak point is cooling. This study measured the hot air around the wire and tested a simple coating that speeds it up.
+How does a Nitinol wire produce linear motion?
+Nitinol is a nickel–titanium shape memory alloy. When a current passes through a Nitinol wire, it heats up and changes from its soft low-temperature phase (martensite) to its stiff high-temperature phase (austenite), and the wire gets shorter. In this study's actuator, one end of the wire is fixed and the other pulls a slider on a linear bearing. When the current is switched off, the wire cools and softens, and a bias spring (20 N/mm) pulls the slider back. Repeating this heat–cool cycle gives a back-and-forth linear stroke with no motor or gears.
+Measured The wires contracted by a recoverable strain of about 4% at 7 V, which corresponds to complete transformation to austenite (austenite finish temperature 87.5 °C). Heating is fast; cooling by natural convection is slow, and that sets how often the actuator can cycle.
+What problem did we study?
+Nitinol actuators have a high power-to-weight ratio but a low actuation frequency, because the wire must cool before the next stroke. The study asked how wire diameter and a polymer coating change cooling, the rising plume of hot air, and actuator performance.
+How did we test it?
+Flexinol wires of 100, 150, 200 and 300 µm were heated at 3–7 V. High-speed schlieren imaging showed the thermal plume, infrared thermography measured temperature, and a laser displacement sensor measured the stroke. A 150 µm wire was also dip-coated to form a beaded polymer surface.
+What did we find?
+Measured From 100 to 300 µm, cooling time rose from 3.36 s to 11.03 s and frequency fell from 230 to 75 mHz. The coated 150 µm wire reached 190 mHz against 163 mHz uncoated, about 17% faster, with nearly the same energy-conversion efficiency.
+Why does it matter?
+Thin wires and a cheap dip coating make faster, more powerful wire actuators. The measured plume widths (2.79 to 4.89 mm) give a rule for how far apart to space wires in multi-wire actuators so they do not heat each other.
+Coated vs uncoated wire
+The coating was made by pulling the wire vertically out of a polymer solution with a motorised axis taken from a 3D printer, at 2 mm/s. This formed a chain of beads about 800 µm apart, each about 353 µm long and 148 µm wide. The beads add a little thermal resistance, so the wire heats faster at a given voltage, and their 3D shape helps the air carry heat away, so it also cools faster.
+150 µm wire at 7 V Heating time Cooling time Actuation frequency
+Uncoated 1.52 s 4.62 s 163 mHz
+Bead-on-fiber coated 1.10 s 4.16 s 190 mHz
+From Table 2 of the paper.
+Measured The thinnest (100 µm) wire had the highest energy-conversion efficiency, 0.18%, and the highest average mechanical output power, 0.25 mW, against 0.02% and 0.08 mW for the 300 µm wire. Its heat transfer coefficient was 136% higher.
+Open question Only one polymer and one coating condition were tested, and the coating's long-term durability, adhesion and stability under repeated heating were not evaluated. Those need testing before practical use.
+Nitinol is one of the main materials used in 4D printing. See how it compares with shape memory polymers in What is 4D printing?
+Cite this paper R. Kumar, B. K. Mishra, P. K. Panigrahi, B. B. Samal, A. Dwivedi, B. Bhattacharya. Thermal-Plume and Thermo-Mechanical Characteristics of Nitinol SMA Actuators with Bead-on-Fiber Coating. Sensors and Actuators A: Physical , Elsevier, Vol. 412, 118654, 2026. DOI: 10.1016/j.sna.2026.118654 Read at the publisher (DOI) Full text PDF Video on YouTube
+Video summary (3 min 56 s).
+Related
+What is 4D printing? Materials and the stimuli they respond to
+Research at IIT Kanpur Smart materials, actuators and metamaterials
+
+
+==== https://www.drbijay.com/paper-pha-3d-printing-dimensional-accuracy.html ====
+Paper summary · National Academy Science Letters, 2026
+3D printing polyhydroxyalkanoates (PHA) by FDM: from warping to parts accurate within 0.1 mm
+PHA is a fully biodegradable plastic made by microbes. It is also difficult to print. This study set out a working process window for an unmodified commercial filament.
+Why is PHA difficult to print by FDM?
+The commercial PHA filament tested here was identified as polyhydroxybutyrate (PHB), the most common PHA. PHB is highly crystalline, so it shrinks strongly as it cools after leaving the nozzle. That causes warping and poor adhesion to the print bed, and it makes dimensions hard to hold. Blending PHB with other polymers makes printing easier but reduces its biodegradability. The aim was to print it accurately without any additives.
+Measured Printing itself raised the crystallinity from about 40.9% in the filament to about 61.8% in the printed part (XRD). The filament also measured 1.71–1.73 mm across, slightly under the stated 1.75 mm.
+What problem did we study?
+How to print an unmodified, fully biodegradable PHA (PHB) filament reliably by FDM, and which settings control dimensional accuracy.
+How did we test it?
+The filament was characterised by FTIR, DTA, FE-SEM, EDS and XRD. Test towers and bed-adhesion trials on a Creality Ender 3 S1 Pro set the process window. A Box–Behnken design varied layer thickness, nozzle temperature, flow and speed on 15 mm cubes, analysed by response surface methodology.
+What did we find?
+Measured An unheated bed with a brim worked best. Flow rate had by far the strongest effect on accuracy on all three axes. The optimum was 0.12 mm layers, 204 °C, 100% flow and 48 mm/s. Confirmation prints measured 15.00–15.09 mm against the 15 mm target, within 0.1 mm.
+Why does it matter?
+Accurate parts from unmodified PHB mean sustainable printing does not have to trade away biodegradability. Small dimensional errors add up in assemblies and lattices, so holding 0.1 mm matters for functional parts.
+Recommended starting settings
+Setting Value found in this study
+Bed No heating, printed in ambient conditions (27–30 °C, 50–70% humidity), with a brim
+Nozzle temperature Window 190–210 °C; optimum 204 °C
+Print speed Window 30–50 mm/s; optimum 48 mm/s
+Layer thickness 0.12 mm
+Flow 100%
+From the paper's printability assessment and desirability optimisation (composite desirability 0.887). Results apply to this filament and printer; other PHA grades may need adjustment.
+Why flow matters most. Flow sets how much molten PHB goes into each bead, which controls bead size and how tightly beads and layers bond. More flow improved accuracy in X and Y at thin layers, but could add stacking error in Z.
+Proposed The paper suggests future 4D and functionally graded printing with PHB for biomedical devices and soft robotics. These were not tested here.
+Related: how the same PHB breaks down in an anaerobic digester, in Science of the Total Environment (2025) . Printability limits like this are one of the practical limits discussed in What is 4D printing?
+Cite this paper A. Jena, B. B. Samal, C. S. Kumar, S. K. Varshney. Sustainable 3D Printing of Polyhydroxyalkanoates: Material Characterization, Printability, and Parametric Optimization for Enhanced Dimensional Accuracy. National Academy Science Letters , Springer Nature, published online 21 August 2026, 2026. DOI: 10.1007/s40009-026-02354-w Read at the publisher (DOI) Full text PDF Video on YouTube
+Video summary (2 min 21 s).
+Related
+Sustainable materials research Biodegradable polymers for 3D and 4D printing
+What is 4D printing? Definition and worked example
+
+
+==== https://www.drbijay.com/paper-laser-polishing-lpbf-cobalt-chrome.html ====
+Paper summary · International Journal of Advanced Manufacturing Technology, 2024
+Laser polishing of 3D-printed cobalt-chrome: reducing roughness with pulsed laser remelting
+Metal parts made by laser powder bed fusion come out rough. This study used short laser pulses to remelt the surface and a design of experiments to find the best settings.
+What problem was studied?
+Laser powder bed fusion (LPBF) parts have rough surfaces, partly because unmelted powder particles stick to them. Rough surfaces usually need finishing before the part can be used. The study tested pulsed laser remelting as a finishing step.
+How was it tested?
+10 mm CoCr cubes were built on an EOS M270 from EOS CobaltChrome MP1 powder. Their surfaces were remelted with overlapping nanosecond laser pulses (about 10 ns), varying pulse energy, overlap in X and Y, and spot size (1, 2 and 3 mm), using a Box–Behnken design, ANOVA and response surface optimisation.
+What was found?
+Measured The 2 mm spot gave the best finish: the lowest measured roughness was Sa 6.34 µm, a 50.46% reduction from the as-built surface, at 1 J pulse energy with 20–50% overlaps. The square of laser power was the most significant factor.
+Why does it matter?
+Spot size sets a window. A 1 mm spot concentrates the energy and drills into the surface. A 3 mm spot does not melt the peaks fully. A 2 mm spot remelts the peaks without severe ablation. This gives a starting point for finishing LPBF cobalt-chrome without machining.
+Measured results and model predictions
+Measured Lowest roughness found in the experiments: Sa 6.87 µm (average of five repeats) with the 1 mm spot, 6.34 µm with the 2 mm spot, and 7.12 µm with the 3 mm spot.
+Model prediction The response-surface optimiser predicted Sa 3.93 µm for the 2 mm spot at 1 J with 20% overlap in X and Y. That is a model output, not a measured value.
+Limits. Nanosecond pulses melt only a thin surface layer, so they can smooth peaks and valleys but not deeper defects. Small spot sizes, limited by the laser's maximum pulse energy, make the process slow. Higher pulse energy and larger spots are suggested for future work. Microhardness stayed around that of the base material.
+Related reading: the book chapter Laser surface modification of metal additive manufactured parts (CRC Press, 2021) and other chapters on LPBF .
+Cite this paper A. Kumar, R. Harikrishnan, B. B. Samal, C. S. Kumar, A. K. Nath. Laser polishing of cobalt chrome alloy fabricated by laser powder bed fusion process: Design of experiment-based approach for reducing surface roughness. International Journal of Advanced Manufacturing Technology , Springer, Vol. 134, pp. 1245–1264, 2024. DOI: 10.1007/s00170-024-14101-w Read at the publisher (DOI) Full text PDF Video on YouTube
+Video summary (2 min 07 s).
+Related
+Books and chapters Including LPBF processing and post-processing
+All publications Journal articles with summaries
+
+
+==== https://www.drbijay.com/evrn-project.html ====
+Project · IIT Kanpur and Rolls-Royce · launched 25 November 2026
+EVRN: how engine vibration becomes aircraft cabin noise
+A six-month joint research project of Rolls-Royce and IIT Kanpur on structure-borne noise, carried out at the Smart Materials, Structures and Systems (SMSS) Lab.
+Illustration of the path studied: engine vibration, through the aircraft structure, to noise in the cabin.
+The engineering question
+Part of the noise passengers hear does not come through the air from the engines. It comes through the aircraft itself. Engine vibration passes into the airframe, travels through the structure and makes cabin panels radiate sound. This is structure-borne noise . The Engine Vibration Related Noise (EVRN) project studies how these vibrations move through the structure and interact with cabin acoustics, with the aim of finding ways to reduce the noise.
+How it will be studied
+A test rig at IIT Kanpur with an experimental aircraft fuselage model that represents an aircraft in flight.
+A mechanical vibration source standing in for the engine.
+Acoustic and vibration sensors to measure how vibration and sound travel through the model.
+Validation of a Rolls-Royce numerical method : its predictions will be compared with the rig measurements to check how accurately it predicts vibration behaviour.
+The collaboration
+Rolls-Royce and IIT Kanpur signed a memorandum of understanding earlier in 2026 covering collaborative research, internships, skill development and information exchange. EVRN was launched at IIT Kanpur on 25 November 2026 as a six-month Phase 1. Later phases depend on its results. The launch was attended by Prof. Manindra Agrawal, Director of IIT Kanpur, Prof. Abhay Karandikar of NITI Aayog, and representatives of Rolls-Royce.
+The project is being carried out at the SMSS Lab , Department of Mechanical Engineering, IIT Kanpur, led by Prof. Bishakh Bhattacharya . Dr. Bijaya Bikram Samal is an Institute Postdoctoral Fellow in the same lab.
+Expected outcomes
+Aims, not results The partners describe these goals:
+A better understanding of how engine vibration turns into cabin noise
+A check on how accurately the Rolls-Royce numerical method predicts vibration behaviour
+Guidance for future cabin noise reduction and passenger comfort
+Stronger aerospace research capability and industry–academia exchange in India
+This page will be updated as public results become available.
+Sources
+Indian Masterminds, Rolls-Royce and IIT Kanpur research project on aircraft cabin noise , 26 November 2026
+StartupTalky, IIT Kanpur collaborates with Rolls-Royce on quieter aircraft engine technology , 26 November 2026
+Project facts
+Partners Rolls-Royce and IIT Kanpur
+Launched 25 November 2026, six-month Phase 1
+Where SMSS Lab, Mechanical Engineering, IIT Kanpur
+Topic Structure-borne engine vibration and cabin noise
+Related
+Cargo Hyperloop (CABCH) Another project at the SMSS Lab
+Research Vibration isolation, metamaterials and smart structures
+In the media Press coverage
+
+
+==== https://www.drbijay.com/cargo-hyperloop.html ====
+Cargo Hyperloop
+A compressed-air cargo transport system, built and demonstrated at 1:20 scale at IIT Kanpur.
+1:20 Scale of the working testbed
+2 years Project sponsored by CMPDI, Ministry of Coal
+Team Leader Dr. Samal's role in the project
+Patent filed Rail-wheel propulsion system (202611001298)
+Watch the Project Film
+The full demonstration cycle on the closed-loop testbed, including a continuous-loop run at real-time speed.
+Your browser cannot play this video. Download the film .
+Cargo Hyperloop 1:20-scale testbed, SMSS Lab, Department of Mechanical Engineering, IIT Kanpur (2 min 24 s).
+The Compressed-Air Based Cargo Hyperloop (CABCH) is a proof of concept designed and built at the Smart Materials, Structures & Systems (SMSS) Lab, IIT Kanpur . It moves cargo pods through a closed-loop pipeline using compressed air.
+Why build it?
+Moving goods by road and rail brings air pollution, congestion and uncertain delivery times. The project asks whether cargo can instead travel in sealed pods through a pipeline, automatically and on a fixed schedule. The two-year project was sponsored by the Central Mine Planning & Design Institute (CMPDI) , under the Ministry of Coal.
+How the system works
+Propulsion: the pod is driven by high-velocity compressed air, assisted by atmospheric flow, and steered through the loop by flow control valves that open and close in sequence.
+Pod: a 1:20-scale "Cargobot" with an aerodynamically shaped body.
+Guidance: a three-rail system with new wheel and rail profiles keeps the pod stable through tight curves at high speed. An Indian patent has been filed on this rail-wheel arrangement.
+Sensing and control: instruments track the pod around the loop and stop it accurately at stations. A dashboard shows its position, speed and a live camera view.
+Cargo handling: automated loading from a hopper and automated unloading at the station, so the cycle repeats without anyone touching the pod.
+Together, the testbed brings propulsion, guidance, sensing and cargo handling into one working system, and runs continuous loops in autonomous mode.
+What the 1:20 testbed has shown, and what it has not
+CABCH is a laboratory demonstrator (TRL 4). It is important to separate what has been shown on the scaled testbed from what a full-size system would still need.
+Demonstrated on the 1:20 testbed Not yet demonstrated
+Compressed-air propulsion of a pod around a closed loop, with valves opening and closing in sequence A full-size pipeline and pod
+Stable running through tight curves on the three-rail wheel and rail system Full-scale payload, speed and energy use
+Automated loading, unloading and accurate stops at stations Long-distance routes and operation in mines or ports
+Continuous autonomous loops with live monitoring on a dashboard Cost per tonne carried, compared with road, rail and conveyors
+No full-scale design figures for CABCH have been published, so this page does not quote any.
+Where it could be used
+Proposed Possible uses if the concept is scaled up:
+Carrying coal, minerals and industrial goods between mines, ports and processing plants
+Automated deliveries inside warehouses, campuses and hospitals
+Sensitive defence supply lines
+Quick commerce
+Dr. Samal's role
+Dr. Bijaya Bikram Samal led the multidisciplinary team that designed, built and demonstrated the testbed. The project was guided by Prof. Bishakh Bhattacharya (Principal Investigator) and Dr. Rajesh Ranjan (Co-Principal Investigator), and is the work of every team member over two years. It sits alongside his research on 4D printing and smart materials .
+Project facts
+Name Compressed-Air Based Cargo Hyperloop (CABCH)
+Where SMSS Lab, Mechanical Engineering, IIT Kanpur
+Sponsor CMPDI, under the Ministry of Coal
+Leadership PI: Prof. Bishakh Bhattacharya. Co-PI: Dr. Rajesh Ranjan. Team Leader: Dr. B. B. Samal
+Patent Indian application 202611001298 (filed)
+Stage TRL 4: working laboratory demonstrator
+Technologies & patents
+Related
+EVRN project Rolls-Royce and IIT Kanpur, at the same lab
+What is 4D printing? Dr. Samal's main research field
+Featured in an IIT Kanpur Film
+Download the clip .
+The Cargo Hyperloop testbed appears in a film made by IIT Kanpur in which N. R. Narayana Murthy , founder of Infosys and an IIT Kanpur alumnus (M.Tech, Electrical Engineering, 1969), reflects on what the institute gave him.
+He says that none of us reach where we are entirely on our own, and that he learned "not just from classrooms" but from watching how brilliant minds approached problems. As he says this, the film shows the Cargo Hyperloop lab, where Dr. Samal and team members are seen designing parts and working on the pod and track.
+22-second excerpt. Film and footage: Indian Institute of Technology Kanpur.
+From the Lab
+Propulsion and loading
+The compressed-air inlet and the loading hoppers.
+Dashboard and controls
+Live pod position on the loop, onboard camera view and system status.
+The test track
+Dr. Samal with the closed-loop pipeline in the Hyperloop Facility.
+More photos
+Cargo Hyperloop FAQ
+What does CABCH stand for?
+CABCH stands for Compressed-Air Based Cargo Hyperloop, a proof of concept for moving cargo pods through a pipeline using compressed air, built at the SMSS Lab, IIT Kanpur.
+Is the Cargo Hyperloop testbed full size?
+No. The working testbed is built at 1:20 scale. It demonstrates propulsion, guidance, sensing and automated loading and unloading in the laboratory. A full-size system has not been built.
+Who sponsored the Cargo Hyperloop project?
+The two-year project was sponsored by the Central Mine Planning and Design Institute (CMPDI), under the Ministry of Coal, Government of India.
+Who led the Cargo Hyperloop team?
+Dr. Bijaya Bikram Samal led the team that designed, built and demonstrated the testbed. Prof. Bishakh Bhattacharya was Principal Investigator and Dr. Rajesh Ranjan Co-Principal Investigator.
 
 
 ==== https://www.drbijay.com/about.html ====
@@ -509,7 +871,7 @@ Project page and film
 Industry · Rolls-Royce
 Engine Vibration Related Noise (EVRN)
 A six-month joint research project of Rolls-Royce and IIT Kanpur, launched on 25 November 2026. It studies structure-borne noise: engine vibrations that travel through the aircraft structure and reach the cabin as sound. A scale fuselage model driven by a mechanical vibration source, fitted with acoustic and vibration sensors, will validate a numerical method developed by Rolls-Royce. The project is being carried out at the SMSS Lab, IIT Kanpur, led by Prof. Bishakh Bhattacharya .
-News
+Project page
 Key Findings
 What the published work shows, in brief. Each links to the paper.
 Programming decides how a 4D-printed part behaves
@@ -548,7 +910,7 @@ R. Kumar, B. K. Mishra, P. K. Panigrahi, B. B. Samal , A. Dwivedi, B. Bhattachar
 Thermal-Plume and Thermo-Mechanical Characteristics of Nitinol SMA Actuators with Bead-on-Fiber Coating
 Sensors and Actuators A: Physical , Elsevier, Vol. 412, 118654
 SJR Q1 (2025) JIF 5.1 (2025) SCIE
-DOI PDF Video
+Summary DOI PDF Video
 2026
 N. Choudhary, T. Gupta, A. Dwivedi, B. B. Samal* , P. Roy, R. Bhartiya, B. Bhattacharya
 Peridynamics modeling and experimental investigation of wave isolation in shells and mechanical metasurfaces
@@ -566,7 +928,7 @@ A. Jena, B. B. Samal* , C. S. Kumar, S. K. Varshney
 Sustainable 3D Printing of Polyhydroxyalkanoates: Material Characterization, Printability, and Parametric Optimization for Enhanced Dimensional Accuracy
 National Academy Science Letters , Springer Nature, published online 21 August 2026
 SJR Q3 (2025) JIF 1.1 (2025) SCIE Corresponding author
-DOI PDF Video
+Summary DOI PDF Video
 2025
 A. Jena, A. P. Thomas, B. B. Samal* , B. K. Dubey, C. S. Kumar, S. K. Varshney
 Assessing the anaerobic biodegradability of PHB filament and its 3D printed sheets through biochemical methane potential (BMP) test
@@ -578,13 +940,13 @@ B. B. Samal* , S. K. Varshney, C. S. Kumar
 Four-dimensional (4D) Printing through FDM: Effect of infill density and bed temperature on shape memory properties in different thermo-mechanical programming conditions
 Journal of Mechanical Science and Technology , Springer, Vol. 38, Issue 8, pp. 4313–4319
 SJR Q2 (2025) JIF 2.2 (2025) SCIE 4D printing First author Corresponding author
-DOI PDF Video
+Summary DOI PDF Video
 2024
 A. Kumar, R. Harikrishnan, B. B. Samal , C. S. Kumar, A. K. Nath
 Laser polishing of cobalt chrome alloy fabricated by laser powder bed fusion process: Design of experiment-based approach for reducing surface roughness
 International Journal of Advanced Manufacturing Technology , Springer, Vol. 134, pp. 1245–1264
 SJR Q1 (2024) JIF 3.1 (2024) SCIE
-DOI PDF Video
+Summary DOI PDF Video
 2024
 B. B. Samal* , A. Jena, S. K. Varshney, C. S. Kumar
 FDM 4D printing: A low-cost approach of shape programming and assessing the shape memory properties using angle measurement methods in hot water actuation testing apparatus
@@ -596,7 +958,7 @@ B. B. Samal* , A. Jena, S. K. Varshney, C. S. Kumar
 4D Printing of Shape Memory Polymers: A Comparative Study of Programming Methodologies on Various Material Properties
 Smart Materials and Structures , IOP Publishing, Vol. 32, No. 7, 074003
 SJR Q1 (2023) JIF 3.7 (2023) SCIE 4D printing First author Corresponding author
-DOI PDF Video
+Summary DOI PDF Video
 2021
 A. Jena, B. B. Samal , C. S. Kumar, S. K. Varshney
 Analysis of electro-thermo-mechanical behavior of thin film Ni50Ti50 and Ni40Ti50Cu10 shape memory alloys for application in thermal actuators

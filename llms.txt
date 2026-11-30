@@ -18,11 +18,23 @@ Key facts:
 ## Main pages
 - [Home](https://www.drbijay.com/): profile, quick facts, research, statistics
 - [4D Printing in India: who started it](https://www.drbijay.com/4d-printing-india.html): history of 4D printing research in India since 2016, with sources
-- [What is 4D printing?](https://www.drbijay.com/what-is-4d-printing.html): plain-language guide to 4D printing, materials, programming and applications
+- [What is 4D printing?](https://www.drbijay.com/what-is-4d-printing.html): definition, a step-by-step shape memory polymer example from published experiments, materials, stimuli and limits
+- [How shape recovery is measured in 4D-printed polymers](https://www.drbijay.com/shape-recovery-4d-printing.html): fold-deploy test, Rf, Rr and SMI equations, worked example from real data
 - [About](https://www.drbijay.com/about.html): biography, journey, education, mentors
 - [Publications](https://www.drbijay.com/publications.html): journal articles with DOIs
 - [Books and chapters](https://www.drbijay.com/books.html)
 - [Conferences](https://www.drbijay.com/conferences.html)
+
+## Paper summaries (plain language, with DOI)
+- [Programming during vs after printing (Smart Mater. Struct. 2023)](https://www.drbijay.com/paper-4d-printing-programming-pdp-pap.html)
+- [Infill density and bed temperature in FDM 4D printing (J. Mech. Sci. Technol. 2024)](https://www.drbijay.com/paper-4d-printing-infill-bed-temperature.html)
+- [Nitinol SMA wire actuators with bead-on-fiber coating (Sens. Actuators A 2026)](https://www.drbijay.com/paper-nitinol-sma-actuator-bead-on-fiber.html)
+- [3D printing PHA/PHB by FDM for dimensional accuracy (Natl. Acad. Sci. Lett. 2026)](https://www.drbijay.com/paper-pha-3d-printing-dimensional-accuracy.html)
+- [Laser polishing of LPBF cobalt-chrome (Int. J. Adv. Manuf. Technol. 2024)](https://www.drbijay.com/paper-laser-polishing-lpbf-cobalt-chrome.html)
+
+## Projects
+- [Cargo Hyperloop (CABCH)](https://www.drbijay.com/cargo-hyperloop.html): 1:20-scale compressed-air cargo testbed, SMSS Lab, IIT Kanpur
+- [EVRN](https://www.drbijay.com/evrn-project.html): Rolls-Royce and IIT Kanpur project on engine vibration related cabin noise
 - [Research metrics](https://www.drbijay.com/metrics.html): citations and h-index
 
 ## Optional
