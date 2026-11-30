@@ -97,7 +97,7 @@
       out+='<text x="'+(x+w/2)+'" y="'+(H-10)+'" text-anchor="middle">'+d[0]+(d[0]===yr?'*':'')+'</text>'});
     svg.innerHTML=out;svg.setAttribute('aria-label','Citations per year: '+data.map(function(d){return d[0]+': '+d[1]}).join(', '));
   }
-  drawChart([[2022,3],[2023,10],[2024,32],[2025,56],[2026,52]]);
+  drawChart([[2022,3],[2023,10],[2024,32],[2025,56],[2026,53]]);
 
   /* research metrics: metrics.json (Google Scholar, refreshed daily by the site's update job) + OpenAlex (live) */
   function setM(k,v){$$('[data-m="'+k+'"]').forEach(function(e){if(e.hasAttribute('data-to')){e.setAttribute('data-to',v);e.textContent=fmt(v,e.getAttribute('data-suf'))}else e.textContent=v})}
@@ -110,4 +110,23 @@
     if(!a||!a.summary_stats)return;setM('oa-cites',a.cited_by_count);setM('oa-h',a.summary_stats.h_index);setM('oa-i10',a.summary_stats.i10_index);setM('oa-works',a.works_count);
     $$('.oa-live').forEach(function(e){e.hidden=false});
   }).catch(function(){});
+})();
+/* Measurement: one event per click. doi_click = a DOI link to the publisher; pdf_download = a PDF hosted on this site. */
+(function(){
+  function send(name,p){try{if(typeof gtag==='function')gtag('event',name,p)}catch(e){}}
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;
+    var h=a.getAttribute('href')||'',page=location.pathname;
+    var doi=h.match(/^https?:\/\/(?:dx\.)?doi\.org\/(.+)$/i);
+    if(doi){send('doi_click',{doi:decodeURIComponent(doi[1]),paper_id:a.getAttribute('data-paper')||decodeURIComponent(doi[1]),link_url:h,page_path:page});return}
+    var pdf=h.match(/(?:^|\/)assets\/papers\/([\w.-]+\.pdf)(?:[?#].*)?$/i);
+    if(pdf){send('pdf_download',{file_name:pdf[1],paper_id:a.getAttribute('data-paper')||pdf[1].replace(/\.pdf$/i,''),link_url:new URL(h,location.href).href,page_path:page})}
+  },true);
+  /* Video: load the YouTube player only when a reader presses play. */
+  Array.prototype.forEach.call(document.querySelectorAll('button.yt[data-id]'),function(b){
+    b.addEventListener('click',function(){
+      var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.getAttribute('data-id')+'?autoplay=1&rel=0';
+      f.title=b.getAttribute('aria-label')||'Video';f.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;
+      f.className='ytf';b.replaceWith(f)});
+  });
 })();
